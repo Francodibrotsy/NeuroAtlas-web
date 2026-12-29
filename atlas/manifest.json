@@ -1,0 +1,234 @@
+{
+  "sourceId": "ahra-3d-2020",
+  "version": "1.0.0",
+  "unit": "m",
+  "rasMmToScene": [
+    [
+      0.001,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.001
+    ],
+    [
+      0.0,
+      -0.001,
+      0.0
+    ]
+  ],
+  "assets": [
+    {
+      "id": "ahra_12113",
+      "nodes": [
+        "ahra_12113_L",
+        "ahra_12113_R"
+      ],
+      "file": "ahra_12113.glb",
+      "bytes": 595992,
+      "sha256": "ae428f329bc3de0731b4ea4682521426618dc319bf81d6c2712dc04070b4043c"
+    },
+    {
+      "id": "ahra_12131",
+      "nodes": [
+        "ahra_12131_L",
+        "ahra_12131_R"
+      ],
+      "file": "ahra_12131.glb",
+      "bytes": 396044,
+      "sha256": "c0cc2d7d66c5c4693cb961babbbf2b15d9c51254fbb9962cfff799b90a2562de"
+    },
+    {
+      "id": "ahra_12139",
+      "nodes": [
+        "ahra_12139_L",
+        "ahra_12139_R"
+      ],
+      "file": "ahra_12139.glb",
+      "bytes": 528288,
+      "sha256": "32431cc9d8ed7f48868a77c275fbbe1bd6ea8e10805deb446cd0b0bafff04178"
+    },
+    {
+      "id": "ahra_12148",
+      "nodes": [
+        "ahra_12148_L",
+        "ahra_12148_R"
+      ],
+      "file": "ahra_12148.glb",
+      "bytes": 428904,
+      "sha256": "8540e669c42a44846547261a9bea094737dba93f113559f8657e4945a6185840"
+    },
+    {
+      "id": "ahra_12176",
+      "nodes": [
+        "ahra_12176_L",
+        "ahra_12176_R"
+      ],
+      "file": "ahra_12176.glb",
+      "bytes": 91400,
+      "sha256": "a53cd45fd20b5beca55a0256045d289bfe70204f3c666012106ac933b9bc5616"
+    },
+    {
+      "id": "ahra_12155",
+      "nodes": [
+        "ahra_12155_L",
+        "ahra_12155_R"
+      ],
+      "file": "ahra_12155.glb",
+      "bytes": 131916,
+      "sha256": "ff196514b069351b6b6ad2d4d4205dd2022edf4ee2769941200a437d40d397f7"
+    },
+    {
+      "id": "ahra_12170",
+      "nodes": [
+        "ahra_12170_L",
+        "ahra_12170_R"
+      ],
+      "file": "ahra_12170.glb",
+      "bytes": 74428,
+      "sha256": "8b95761e70fbe8fd1188ef4f2bf0dbc4c9f82e15ad57b0d9b68703351ec74e9c"
+    },
+    {
+      "id": "ahra_10361",
+      "nodes": [
+        "ahra_10361_L",
+        "ahra_10361_R"
+      ],
+      "file": "ahra_10361.glb",
+      "bytes": 31972,
+      "sha256": "5919ba543904837907c074602b2b1fcf906eb41f375d3420166a111919a2e2ff"
+    },
+    {
+      "id": "ahra_10390",
+      "nodes": [
+        "ahra_10390"
+      ],
+      "file": "ahra_10390.glb",
+      "bytes": 94964,
+      "sha256": "88ebf5392695d5f832bb13e65e2c41c032f577e34bdccaf50a6797e03f680cac"
+    },
+    {
+      "id": "ahra_10467",
+      "nodes": [
+        "ahra_10467"
+      ],
+      "file": "ahra_10467.glb",
+      "bytes": 56648,
+      "sha256": "dfd50b01cc9bf2e324c7de5f62f8f3f6ee18d41daa2f194891f27f43f7f4c6a2"
+    },
+    {
+      "id": "ahra_10334",
+      "nodes": [
+        "ahra_10334_L",
+        "ahra_10334_R"
+      ],
+      "file": "ahra_10334.glb",
+      "bytes": 94248,
+      "sha256": "83733ce45f2d55a582c4812f880ae7f0a3d1bfcb49f58ca7d26de28556137e44"
+    },
+    {
+      "id": "ahra_10338",
+      "nodes": [
+        "ahra_10338_L",
+        "ahra_10338_R"
+      ],
+      "file": "ahra_10338.glb",
+      "bytes": 79224,
+      "sha256": "1c1b1481372ea71e22df8e1886fb44df422e351262acbabafd87331d67f12791"
+    },
+    {
+      "id": "ahra_10342",
+      "nodes": [
+        "ahra_10342_L",
+        "ahra_10342_R"
+      ],
+      "file": "ahra_10342.glb",
+      "bytes": 38156,
+      "sha256": "da159fed1846edbe092057f33cd4167aad3c7e32a02b007315df9daa396dfe14"
+    },
+    {
+      "id": "ahra_10561",
+      "nodes": [
+        "ahra_10561"
+      ],
+      "file": "ahra_10561.glb",
+      "bytes": 134996,
+      "sha256": "078d7ed8a391afaddb568933249651198af391dd84e623d0c04d58188ab6ceae"
+    },
+    {
+      "id": "ahra_10648",
+      "nodes": [
+        "ahra_10648"
+      ],
+      "file": "ahra_10648.glb",
+      "bytes": 84492,
+      "sha256": "3f63e5f505ac9837d70f4686f47a64ae2b5ab405a92e45d71114e69cd497674c"
+    },
+    {
+      "id": "ahra_10661",
+      "nodes": [
+        "ahra_10661"
+      ],
+      "file": "ahra_10661.glb",
+      "bytes": 66740,
+      "sha256": "dc1619a8fbbb0961496e97b51d866ee7cadc72725cb86e2bfe5263d000f5c807"
+    },
+    {
+      "id": "ahra_10662",
+      "nodes": [
+        "ahra_10662"
+      ],
+      "file": "ahra_10662.glb",
+      "bytes": 59376,
+      "sha256": "5e79550a99a75cad43dd532d2d9702369198eb85c583d4567f054bf33fc2012c"
+    },
+    {
+      "id": "ahra_10656",
+      "nodes": [
+        "ahra_10656"
+      ],
+      "file": "ahra_10656.glb",
+      "bytes": 484796,
+      "sha256": "d0316cc2363c2e28fd1222d17c0134487d6015c7d59d20c987663313b725b41c"
+    },
+    {
+      "id": "ahra_10596",
+      "nodes": [
+        "ahra_10596_L",
+        "ahra_10596_R"
+      ],
+      "file": "ahra_10596.glb",
+      "bytes": 107876,
+      "sha256": "dc2767d876214284238d4f57e69f2a831b3620d4f3ad5e2bc1c8bb00b743d988"
+    },
+    {
+      "id": "ahra_10602",
+      "nodes": [
+        "ahra_10602"
+      ],
+      "file": "ahra_10602.glb",
+      "bytes": 29144,
+      "sha256": "10c3c5ac522145ef14710510b33e173a9a5555929607fc59ea8daaabeaa74a26"
+    },
+    {
+      "id": "ahra_12369",
+      "nodes": [
+        "ahra_12369"
+      ],
+      "file": "ahra_12369.glb",
+      "bytes": 20796,
+      "sha256": "081c662ece11ad478f4de0d16ae62e6eea9cea26d346f1e43549e3f4e43d0535"
+    },
+    {
+      "id": "ahra_12805",
+      "nodes": [
+        "ahra_12805"
+      ],
+      "file": "ahra_12805.glb",
+      "bytes": 48832,
+      "sha256": "a90407a8b81c6724d01c5650dde84f4138cdd2cdbee505816975261ff005d467"
+    }
+  ]
+}

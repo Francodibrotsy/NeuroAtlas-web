@@ -1,0 +1,100 @@
+NeuroAtlas · Créditos y licencias
+Uso educativo. Las fichas están pendientes de revisión científica.
+
+RECURSOS ANATÓMICOS
+
+Los recursos anatómicos que se indican a continuación se distribuyen bajo
+Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Los titulares originales no avalan necesariamente estas adaptaciones.
+
+Ding, S.-L. et al. (2020). Allen Human Reference Atlas – 3D, 2020, v1.0.0.
+RRID:SCR_017764. © 2019 Allen Institute for Brain Science.
+https://download.alleninstitute.org/informatics-archive/allen_human_reference_atlas_3d_2020/version_1/
+Agrupación de etiquetas, extracción, suavizado, simplificación, reflexión,
+compresión y coloración de superficies. Traducciones didácticas al español.
+
+Ahmadi, S.-A., Raiser, T. M., Rühl, R. M., Flanagin, V. L. y zu Eulenburg, P.
+(2021). IE-Map. Incluye el canal semicircular de David et al. (2016).
+https://github.com/pydsgz/IEMap/tree/4c3ede9cbe994bb3546044446e3b51a84efd514d
+https://doi.org/10.1038/srep32772
+Conversión de superficies a GLB, coloración y reflexión para el lado izquierdo.
+Se presenta en un espacio independiente del atlas cerebral.
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution
+4.0 International. https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html
+Selección, agrupación, simplificación, conversión a GLB y animación didáctica.
+
+BIBLIOTECAS DE SOFTWARE
+
+React, React DOM y Scheduler
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Three.js
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+meshoptimizer
+
+MIT License
+
+Copyright (c) 2016-2024 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
