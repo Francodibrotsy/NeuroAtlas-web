@@ -77,8 +77,18 @@
         "ahra_12155_R"
       ],
       "file": "ahra_12155.glb",
-      "bytes": 131916,
-      "sha256": "ff196514b069351b6b6ad2d4d4205dd2022edf4ee2769941200a437d40d397f7"
+      "bytes": 43860,
+      "sha256": "379d3551ed8557e6be3ca895ecd856fee4ade95de271f03deb72407e46db642a"
+    },
+    {
+      "id": "ahra_12156",
+      "nodes": [
+        "ahra_12156_L",
+        "ahra_12156_R"
+      ],
+      "file": "ahra_12156.glb",
+      "bytes": 336336,
+      "sha256": "b857a820506645d29d354d8603318b24ec47ba0cbf72c70c0a74d75193f73e47"
     },
     {
       "id": "ahra_12170",
